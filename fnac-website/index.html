@@ -1,62 +1,275 @@
+
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" dir="ltr">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Explore educational programs and register at Falak Naz Ayoub (FNAC).">
-  <title>FNAC | Explore Our Courses</title>
+  <meta name="description" content="Falak Naz Ayoub Consultancy — online education, professional courses and international school opportunities.">
+  <title>Falak Naz Ayoub Consultancy | Education Creates Opportunities</title>
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Vazirmatn:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
   <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
-  <header class="site-header">
-    <a class="brand" href="#" aria-label="FNAC home">
-      <img src="fnac-logo.jpg" alt="Falak Naz Ayoub — Human Resources and Educational Consulting Services">
+
+<header class="site-header">
+  <div class="navbar">
+    <a class="brand" href="#home">
+      <img src="fnac-logo.jpg" alt="Falak Naz Ayoub Consultancy">
     </a>
-    <a class="header-link" href="#courses">Explore Courses</a>
-  </header>
 
-  <main>
-    <section class="hero">
-      <div class="hero-inner">
-        <p class="eyebrow">FALAK NAZ AYOUB · FNAC</p>
-        <h1>Education that opens<br><span>doors to the future.</span></h1>
-        <p class="hero-description">
-          Explore our educational programs, develop new skills and take
-          the next step in your learning journey.
-        </p>
-        <a class="primary-button" href="#courses">View All Courses</a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">
+      <i class="fa-solid fa-bars"></i>
+    </button>
+
+    <nav class="nav-menu" id="navMenu">
+      <a href="#home" class="nav-link active">
+        <i class="fa-solid fa-house"></i><span data-en="Home" data-fa="خانه">Home</span>
+      </a>
+      <a href="#about" class="nav-link">
+        <i class="fa-regular fa-circle-user"></i><span data-en="About" data-fa="درباره ما">About</span>
+      </a>
+      <a href="#courses" class="nav-link">
+        <i class="fa-solid fa-book-open"></i><span data-en="Courses" data-fa="کورس‌ها">Courses</span>
+      </a>
+      <a href="#school" class="nav-link">
+        <i class="fa-solid fa-graduation-cap"></i><span data-en="School" data-fa="مکتب">School</span>
+      </a>
+      <a href="#contact" class="nav-link">
+        <i class="fa-regular fa-envelope"></i><span data-en="Contact" data-fa="تماس">Contact</span>
+      </a>
+    </nav>
+
+    <div class="nav-actions">
+      <select id="languageSwitcher" aria-label="Choose language">
+        <option value="en">EN</option>
+        <option value="fa">فارسی</option>
+      </select>
+      <a href="#courses" class="nav-cta" data-en="Explore Courses" data-fa="مشاهده کورس‌ها">Explore Courses</a>
+    </div>
+  </div>
+</header>
+
+<main>
+
+<section class="hero section-shell" id="home">
+  <div class="hero-copy reveal">
+    <span class="eyebrow"><span class="eyebrow-dot"></span> LEARN · GROW · ACHIEVE</span>
+
+    <h1>
+      Education Creates
+      <span class="hero-highlight">Opportunities.</span>
+    </h1>
+
+    <p data-en="Discover new skills, explore your interests, and build a brighter future with Falak Naz Ayoub Consultancy."
+       data-fa="مهارت‌های جدید بیاموزید، علاقه‌مندی‌های خود را کشف کنید و آینده روشن‌تری بسازید.">
+      Discover new skills, explore your interests, and build a brighter future with Falak Naz Ayoub Consultancy.
+    </p>
+
+    <div class="hero-actions">
+      <a href="#courses" class="button button-primary">
+        Explore Our Courses <i class="fa-solid fa-arrow-right"></i>
+      </a>
+      <a href="#about" class="text-link">Discover Our Story <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+    </div>
+
+    <div class="hero-note">
+      <i class="fa-solid fa-globe"></i>
+      Learning opportunities, wherever you are.
+    </div>
+  </div>
+
+  <div class="hero-art reveal">
+    <div class="hero-orbit orbit-one"></div>
+    <div class="hero-orbit orbit-two"></div>
+
+    <div class="hero-image-frame">
+      <img src="girl.png" alt="Student holding books">
+    </div>
+
+    <div class="floating-note">
+      <span class="note-icon"><i class="fa-solid fa-book-open"></i></span>
+      <span><strong>Keep Learning</strong><small>Build Your Future</small></span>
+    </div>
+  </div>
+</section>
+
+<section class="features section-shell">
+  <article class="feature-card reveal">
+    <span class="feature-number">01</span>
+    <div class="feature-icon"><i class="fa-solid fa-chalkboard-user"></i></div>
+    <h3>Skilled Instructors</h3>
+    <p>Learn with experienced male and female instructors.</p>
+  </article>
+
+  <article class="feature-card reveal">
+    <span class="feature-number">02</span>
+    <div class="feature-icon"><i class="fa-solid fa-laptop"></i></div>
+    <h3>Online Classes</h3>
+    <p>Access live interactive sessions and educational opportunities from wherever you are.</p>
+  </article>
+
+  <article class="feature-card reveal">
+    <span class="feature-number">03</span>
+    <div class="feature-icon"><i class="fa-solid fa-award"></i></div>
+    <h3>Course Certificates</h3>
+    <p>Receive a certificate after successfully completing your course.</p>
+  </article>
+</section>
+
+<section class="about-section section-shell" id="about">
+  <div class="about-copy reveal">
+    <span class="eyebrow"><span class="eyebrow-dot"></span> WHO WE ARE</span>
+    <h2>About Falak Naz Ayoub Consultancy</h2>
+    <p>
+      Falak Naz Ayoub Consultancy is an online educational platform dedicated
+      to empowering young people across Afghanistan, especially those who have
+      limited access to traditional education. With over 15 years of experience
+      in online teaching, we offer academic, technical and professional courses
+      for students, professionals and job seekers. Our team includes male and
+      female instructors, with separate and mixed class options.
+    </p>
+    <a href="#courses" class="inline-link">Find a course for you <i class="fa-solid fa-arrow-right"></i></a>
+  </div>
+
+  <div class="stats-panel reveal">
+    <div class="stat-card">
+      <span class="stat-icon"><i class="fa-regular fa-calendar-check"></i></span>
+      <div><strong class="counter" data-count="15" data-suffix="+">0</strong><span>Years of Experience</span></div>
+    </div>
+    <div class="stat-card">
+      <span class="stat-icon"><i class="fa-solid fa-wifi"></i></span>
+      <div><strong>Online</strong><span>Learning Platform</span></div>
+    </div>
+    <div class="stat-card">
+      <span class="stat-icon"><i class="fa-regular fa-clock"></i></span>
+      <div><strong>24/7</strong><span>Learning Opportunities</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="courses-section" id="courses">
+  <div class="section-shell">
+    <div class="section-heading reveal">
+      <span class="eyebrow"><span class="eyebrow-dot"></span> OUR LEARNING PROGRAMS</span>
+      <h2>Explore Our Courses</h2>
+      <p>Choose your interest and start your learning journey.</p>
+    </div>
+
+    <div class="course-filters reveal" id="categoryFilter"></div>
+    <div class="course-grid" id="courseGrid"></div>
+  </div>
+</section>
+
+<section class="school-section section-shell" id="school">
+  <div class="school-photo reveal">
+    <img src="course img/School.jpg" alt="Students with books">
+    <div class="photo-caption">
+      <i class="fa-solid fa-book-open"></i>
+      Every learner deserves an opportunity.
+    </div>
+  </div>
+
+  <div class="school-copy reveal">
+    <span class="eyebrow"><span class="eyebrow-dot"></span> INTERNATIONAL SCHOOL OPPORTUNITY</span>
+    <h2>Your Education. Your Future.</h2>
+
+    <p>
+      21K School is a global K–12 online school offering flexible Indian and
+      British curricula, live interactive classes, and personalized learning
+      for students aged 3–18.
+    </p>
+
+    <div class="school-points">
+      <div><i class="fa-solid fa-check"></i><span>Students aged 3–18</span></div>
+      <div><i class="fa-solid fa-check"></i><span>British and Indian curricula</span></div>
+      <div><i class="fa-solid fa-check"></i><span>Live interactive classes</span></div>
+      <div><i class="fa-solid fa-check"></i><span>Flexible online learning</span></div>
+    </div>
+
+    <a href="21k-school.html" class="button button-primary">
+      Apply Now <i class="fa-solid fa-arrow-right"></i>
+    </a>
+  </div>
+</section>
+
+<section class="contact-section" id="contact">
+  <div class="section-shell">
+    <div class="section-heading reveal">
+      <span class="eyebrow"><span class="eyebrow-dot"></span> LET'S CONNECT</span>
+      <h2>Let's Build Your Educational Future</h2>
+      <p>Have a question or need guidance? Send us a message.</p>
+    </div>
+
+    <div class="contact-card reveal">
+      <div class="contact-details">
+        <span class="contact-kicker">CONTACT INFORMATION</span>
+        <h3>We'd love to hear from you.</h3>
+        <p class="contact-intro">Choose the channel that works best for you.</p>
+
+        <a class="contact-method" href="mailto:info@falak-naz.com">
+          <span class="contact-method-icon"><i class="fa-regular fa-envelope"></i></span>
+          <span><small>Email</small><strong>info@falak-naz.com</strong></span>
+        </a>
+
+        <a class="contact-method" href="tel:+93748662990">
+          <span class="contact-method-icon"><i class="fa-solid fa-phone"></i></span>
+          <span><small>Direct phone</small><strong>+93 74 866 2990</strong></span>
+        </a>
+
+        <a class="contact-method" href="https://wa.me/93748662990" target="_blank" rel="noopener">
+          <span class="contact-method-icon"><i class="fa-brands fa-whatsapp"></i></span>
+          <span><small>WhatsApp</small><strong>+93 74 866 2990</strong></span>
+        </a>
+
+        <div class="social-links">
+          <a href="https://www.instagram.com/edu_fnac/" target="_blank" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="https://www.linkedin.com/company/falak-naz-ayoub-educational-consultancy/posts/" target="_blank" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+          <a href="https://whatsapp.com/channel/0029VaDaqCq3LdQNj6Togk2v" target="_blank" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+        </div>
       </div>
-      <div class="hero-side" aria-hidden="true">
-        <div class="hero-rule"></div>
-        <p>LEARN<br>DEVELOP<br>ACHIEVE</p>
-      </div>
-    </section>
 
-    <section class="courses-section" id="courses">
-      <div class="section-heading">
-        <p class="eyebrow dark-eyebrow">OUR EDUCATIONAL PROGRAMS</p>
-        <h2>Explore Our Courses</h2>
-        <p>Select a course to view its registration form.</p>
-      </div>
-      <div class="course-grid" id="courseGrid" aria-live="polite"></div>
-    </section>
+      <form class="contact-form" id="contactForm">
+        <div class="form-heading">
+          <span>START A CONVERSATION</span>
+          <h3>Send us a message</h3>
+        </div>
 
-    <section class="closing-section">
-      <p class="eyebrow">FALAK NAZ AYOUB</p>
-      <h2>Build your knowledge.<br>Shape your future.</h2>
-      <a class="secondary-button" href="#courses">Explore the Programs</a>
-    </section>
-  </main>
+        <label for="name">Your name</label>
+        <input id="name" name="name" type="text" required>
 
-  <footer class="site-footer">
-    <img src="fnac-logo.jpg" alt="FNAC official logo" class="footer-logo">
-    <p>Human Resources &amp; Educational Consulting Services</p>
-    <p class="copyright">© <span id="year"></span> FNAC. All rights reserved.</p>
-  </footer>
+        <label for="email">Your email</label>
+        <input id="email" name="email" type="email" required>
 
-  <script src="script.js"></script>
+        <label for="subject">Subject</label>
+        <input id="subject" name="subject" type="text" required>
+
+        <label for="message">Your message</label>
+        <textarea id="message" name="message" rows="4" required></textarea>
+
+        <button class="button button-dark" type="submit">
+          Send Message <i class="fa-solid fa-paper-plane"></i>
+        </button>
+        <p class="form-note" id="formMessage">Your email application will open with your message ready to send.</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="section-shell footer-inner">
+    <a href="#home" class="footer-brand"><img src="fnac-logo.jpg" alt="FNAC"></a>
+    <p>© <span id="year"></span> Falak Naz Ayoub Consultancy. All rights reserved.</p>
+    <a href="#home" class="back-top" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></a>
+  </div>
+</footer>
+
+<script src="script.js"></script>
 </body>
 </html>
